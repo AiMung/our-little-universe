@@ -5,7 +5,7 @@
     toName: 'Bảo Uyên',
     signature: '— Trọng Huân',
     startKicker: 'Trọng Huân gửi riêng cho',
-    startTitle: '{name}<br><em>một điều</em><br>anh muốn nói',
+    startTitle: '{name}<br><em>có một điều</em><br>anh muốn nói',
     phrases: [
       ['BẢO UYÊN ƠI'],
       ['CÓ ĐIỀU NÀY', 'ANH GIẤU LÂU RỒI'],
@@ -15,27 +15,26 @@
     captionAfterHeart: 'Trọng Huân gửi {name} 💌',
     letter: [
       'Anh không giỏi nói những lời hoa mỹ, nên anh làm món quà nhỏ này để nói thay anh một điều đã giấu từ lâu.',
-      'Từ ngày có em, những ngày bình thường bỗng trở nên đáng nhớ. Anh hay cười vu vơ khi nghĩ đến em, hay chờ tin nhắn của em, và mong ngày mai đến thật nhanh chỉ để được gặp em.',
-      'Anh không hứa sẽ hoàn hảo, nhưng anh hứa sẽ luôn chân thành, luôn ở bên và thương em bằng tất cả những gì anh có.'
+      'Từ ngày có em, những ngày bình thường bỗng trở nên đáng nhớ. Anh hay cười vu vơ khi nghĩ đến em, hay chờ tin nhắn của em, và mong ngày mai đến thật nhanh chỉ để được gặp em.'
     ],
     askKicker: 'Vậy nên…',
-    askTitle: 'Đừng giận anh yêu nữa nhé?',
-    yesText: 'Đồng ý 💖',
+    askTitle: 'Cho ổng xin lũi nhé.',
+    yesText: 'Tha thứ cho anh 💖',
     noText: 'Không',
     noTexts: [
-      'Không',
-      'Thật hả? 🥺',
+      'Vẫn giận',
+      'Em chắc hả? 🥺',
       'Nghĩ lại đi mà',
-      'Anh buồn đó',
-      'Bấm nhầm rồi',
-      'Đừng mà 😭',
-      'Nút kia kìa 👉',
-      'Hết đường chạy 😏'
+      'Anh xin lỗi',
+      'Đừng giận anh nữa',
+      'Hun cái rùi hết giận nha',
+      'Anh khóc í',
+      'Đừng như vậy mà 😭'
     ],
-    askHint: '(thử bấm “Không” xem 😜)',
-    finalTitle: 'Cảm ơn {name} 💖',
-    finalSub: 'Từ hôm nay, mình chính thức là của nhau rồi nhé. Anh sẽ thương em thật nhiều.',
-    finalParticleText: ['YÊU EM', 'NHIỀU ♥'],
+    askHint: '(em vui lòng bấm “Tha thứ cho anh” nhé 🥺)',
+    finalTitle: 'Cảm ơn em đã tha thứ 💖',
+    finalSub: 'Mãi iu bà chả húi',
+    finalParticleText: ['XIN LỖI EM', 'THƯƠNG EM ♥'],
     photos: ['image/1.png', 'image/2.png', 'image/3.png'],
     gallery: [
       { type: 'image', src: 'image/1.png', title: 'Khoảnh khắc đáng nhớ', date: 'Kỷ niệm của chúng mình', caption: 'Nụ cười của Bảo Uyên làm ngày thường của Trọng Huân trở nên rực rỡ.' },
@@ -58,23 +57,6 @@
       'Luôn bên em',
       'Bình yên khi có em'
     ],
-    birthdayWishes: {
-      sweet: [
-        'Chúc mừng sinh nhật Bảo Uyên của anh 🎂💖',
-        'Tuổi mới chúc em luôn xinh đẹp, rạng rỡ, bình an và thật nhiều sức khỏe. Cảm ơn em đã luôn ở bên cạnh, mang lại niềm vui và sự ấm áp cho từng ngày của anh.',
-        'Dù hôm nay hay nhiều năm sau nữa, anh vẫn muốn được nắm tay em thổi nến và cùng em đón thật nhiều sinh nhật hạnh phúc như thế này. Yêu em nhiều lắm!'
-      ],
-      romantic: [
-        'Bảo Uyên thương yêu,',
-        'Hôm nay là ngày thế giới đón thêm một điều dịu dàng nhất — và cũng là ngày anh muốn cảm ơn cuộc đời vì đã đưa em đến bên anh.',
-        'Chúc em bước sang tuổi mới luôn an yên, mọi ước mơ đều nhẹ nhàng nở hoa. Còn anh sẽ luôn ở đây, làm chỗ dựa vững chắc và thương em trọn vẹn từng ngày.'
-      ],
-      cute: [
-        'Ting ting! Sinh nhật công chúa Bảo Uyên tới rồiii 🎉🥰',
-        'Chúc em tuổi mới ăn ngon ngủ kỹ, lúc nào cũng vui vẻ cười tít mắt, tiền đầy túi mà tình thì đầy tim (nhất là tình của anh Trọng Huân nha 😜).',
-        'Thổi nến xong nhớ ước một điều thật to, còn việc chiều chuộng em cứ để anh lo! Happy Birthday Bảo Uyên 💖'
-      ]
-    },
     music: 'music/Maroon 5 - Sugar (Lyrics).mp3'
   };
 
@@ -864,215 +846,10 @@
       if (e.key === 'Escape') {
         if (isLightboxOpen) closeLightbox();
         else if (isGalleryOpen) closeGallery();
-        else if (isCardOpen) closeCard();
       } else if (isLightboxOpen && e.key === 'ArrowLeft') {
         openLightbox(activeIndex - 1);
       } else if (isLightboxOpen && e.key === 'ArrowRight') {
         openLightbox(activeIndex + 1);
-      }
-    });
-  }
-
-  const cardModal = $('#cardModal');
-  const cardCover = $('#cardCover');
-  const cardInside = $('#cardInside');
-  const cardFoldBtn = $('#cardFoldBtn');
-  const cardWishBody = $('#cardWishBody');
-  const candleStatus = $('#candleStatus');
-
-  let isCardOpen = false;
-  let isCardUnfolded = false;
-  let currentTone = 'sweet';
-  const candlesLit = [true, true, true];
-
-  function renderBirthdayWish(tone, animate = false) {
-    currentTone = tone;
-    const paragraphs = CONFIG.birthdayWishes[tone] || [];
-    const populate = () => {
-      cardWishBody.innerHTML = '';
-      paragraphs.forEach((line) => {
-        const p = document.createElement('p');
-        p.textContent = line;
-        cardWishBody.appendChild(p);
-      });
-    };
-
-    $('#cardToneTabs').querySelectorAll('.gal-tab').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.tone === tone);
-    });
-
-    if (!animate) {
-      populate();
-      return;
-    }
-
-    gsap.to(cardWishBody, {
-      opacity: 0,
-      y: 6,
-      duration: 0.16,
-      onComplete: () => {
-        populate();
-        gsap.fromTo(cardWishBody, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.28, ease: 'power2.out' });
-      }
-    });
-  }
-
-  function syncCandlesUI() {
-    const remaining = candlesLit.filter(Boolean).length;
-    candleStatus.textContent = remaining === 0
-      ? 'Điều ước đã được gửi đi ✨'
-      : `${remaining}/3 nến đang cháy`;
-  }
-
-  function blowOutCandle(index) {
-    if (!candlesLit[index]) return;
-    candlesLit[index] = false;
-
-    const candleEl = $(`.cake-candle[data-candle="${index}"]`);
-    const flameEl = candleEl?.querySelector('.cake-flame');
-    const smokeEl = candleEl?.querySelector('.cake-smoke');
-
-    if (flameEl) {
-      gsap.to(flameEl, { scale: 0, opacity: 0, duration: 0.25, ease: 'power2.in' });
-    }
-    if (smokeEl) {
-      gsap.fromTo(
-        smokeEl,
-        { y: 0, scale: 0.5, opacity: 0.85 },
-        { y: -24, scale: 1.7, opacity: 0, duration: 0.85, ease: 'power1.out' }
-      );
-    }
-
-    syncCandlesUI();
-    if (candlesLit.every((lit) => !lit)) {
-      confetti.burst(viewportW / 2, viewportH * 0.42, 95, -Math.PI / 2, 1.35, 16);
-      particles.scatter(16);
-    }
-  }
-
-  function relightCandles() {
-    candlesLit.fill(true);
-    document.querySelectorAll('.cake-flame').forEach((flameEl, idx) => {
-      gsap.fromTo(
-        flameEl,
-        { scale: 0, opacity: 0 },
-        { scale: 1, opacity: 1, duration: 0.35, delay: idx * 0.08, ease: 'back.out(2)' }
-      );
-    });
-    syncCandlesUI();
-  }
-
-  function showCardCover(animate = true) {
-    isCardUnfolded = false;
-    cardFoldBtn.classList.remove('visible');
-    cardInside.classList.remove('active');
-    cardCover.style.display = 'block';
-
-    if (animate) {
-      gsap.fromTo(
-        cardCover,
-        { opacity: 0, rotateY: 16, scale: 0.94 },
-        { opacity: 1, rotateY: 0, scale: 1, duration: 0.45, ease: 'power3.out' }
-      );
-    } else {
-      gsap.set(cardCover, { opacity: 1, rotateY: 0, scale: 1 });
-    }
-  }
-
-  function unfoldCard() {
-    if (isCardUnfolded) return;
-    isCardUnfolded = true;
-    cardFoldBtn.classList.add('visible');
-
-    gsap.to(cardCover, {
-      opacity: 0,
-      rotateY: -18,
-      scale: 0.92,
-      duration: 0.32,
-      ease: 'power2.in',
-      onComplete: () => {
-        cardCover.style.display = 'none';
-        cardInside.classList.add('active');
-        gsap.fromTo(
-          '#cardInside > *',
-          { y: 24, opacity: 0, scale: 0.97 },
-          { y: 0, opacity: 1, scale: 1, duration: 0.5, stagger: 0.1, ease: 'power3.out', clearProps: 'transform' }
-        );
-        confetti.burst(viewportW / 2, viewportH * 0.36, 70, -Math.PI / 2, 1.25, 15);
-      }
-    });
-  }
-
-  function openCard() {
-    audio.init();
-    isCardOpen = true;
-    showCardCover(false);
-    cardModal.setAttribute('aria-hidden', 'false');
-    cardModal.classList.add('on');
-    gsap.fromTo(cardModal, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.32 });
-    gsap.fromTo('.card-panel', { y: 28, scale: 0.96 }, { y: 0, scale: 1, duration: 0.45, ease: 'power3.out' });
-  }
-
-  function closeCard() {
-    if (!isCardOpen) return;
-    isCardOpen = false;
-    cardModal.setAttribute('aria-hidden', 'true');
-    cardModal.classList.remove('on');
-    gsap.to(cardModal, { autoAlpha: 0, duration: 0.28 });
-  }
-
-  function bindBirthdayCardEvents() {
-    renderBirthdayWish('sweet', false);
-    syncCandlesUI();
-
-    gsap.to('#cardEmblem', { y: -7, duration: 1.8, yoyo: true, repeat: -1, ease: 'sine.inOut' });
-    gsap.to('.cake-flame', {
-      scaleY: 1.14,
-      rotation: 4,
-      duration: 0.32,
-      stagger: 0.11,
-      yoyo: true,
-      repeat: -1,
-      ease: 'sine.inOut'
-    });
-
-    $('#cardBtn').addEventListener('click', openCard);
-    $('#openCardFinal').addEventListener('click', openCard);
-    $('#cardClose').addEventListener('click', closeCard);
-    $('#cardOpenBtn').addEventListener('click', unfoldCard);
-    $('#cardFoldBtn').addEventListener('click', () => showCardCover(true));
-
-    cardModal.addEventListener('click', (e) => {
-      if (e.target === cardModal) closeCard();
-    });
-
-    document.querySelectorAll('.cake-candle').forEach((candle) => {
-      candle.addEventListener('click', () => blowOutCandle(Number(candle.dataset.candle)));
-    });
-
-    $('#blowAllBtn').addEventListener('click', () => {
-      [0, 1, 2].forEach((idx, step) => {
-        gsap.delayedCall(step * 0.16, () => blowOutCandle(idx));
-      });
-    });
-
-    $('#relightBtn').addEventListener('click', relightCandles);
-
-    $('#cardToneTabs').addEventListener('click', (e) => {
-      const btn = e.target.closest('.gal-tab');
-      if (btn && btn.dataset.tone !== currentTone) {
-        renderBirthdayWish(btn.dataset.tone, true);
-      }
-    });
-
-    $('#cardCopyBtn').addEventListener('click', async () => {
-      const text = (CONFIG.birthdayWishes[currentTone] || []).join('\n\n');
-      const hint = $('#cardCopyHint');
-      try {
-        await navigator.clipboard.writeText(text);
-        hint.textContent = 'Đã sao chép lời chúc rồi đó 💖';
-      } catch {
-        hint.textContent = 'Hãy bôi đen đoạn lời chúc để sao chép nhé!';
       }
     });
   }
@@ -1378,7 +1155,7 @@
     const pad = (n) => String(n).padStart(2, '0');
     $('#finalTitle').innerHTML = formatName(CONFIG.finalTitle);
     $('#finalSub').textContent = CONFIG.finalSub;
-    $('#finalDate').textContent = `💞 Ngày ${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} – bắt đầu của chúng mình`;
+    $('#finalDate').textContent = `💞 Ngày ${pad(now.getDate())}/${pad(now.getMonth() + 1)}/${now.getFullYear()} – Bảo Uyên đã hun Trọng Huân một cái 💞`;
 
     toggleScene(scenes.final, true, 0.6);
     gsap.from('#final > *', { y: 30, opacity: 0, duration: 0.9, stagger: 0.18, delay: 0.3, ease: 'power3.out' });
